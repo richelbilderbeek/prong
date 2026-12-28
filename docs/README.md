@@ -4,7 +4,8 @@ Cooperative Pong game, written in Processing.
 
 ![Prong v1.0](prong_1_0.png)
 
-You can [play the game on its website](play.md).
+You can [play the game on its website](play.md)
+or at [itch.io](https://richelbilderbeek.itch.io/prong).
 
 ## Gameplay
 
