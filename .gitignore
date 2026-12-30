@@ -5,5 +5,21 @@ application.linux64
 application.windows32
 application.windows64
 application.macosx
-processing-*
 itch_build
+
+# Created by download_processing.sh, build.sh and test.sh
+/processing-4.3
+/processing.tgz
+/build/
+
+# Generated when building the website
+/docs/prong.deb
+/docs/prong_windows.zip
+/site/
+
+# Generated when building the Debian package
+/debian/.debhelper/
+/debian/prong/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.substvars

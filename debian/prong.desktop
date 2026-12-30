@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Prong
+GenericName=Cooperative Pong game
+Comment=Pong for two teams of one or two players
+Exec=/usr/games/prong
+Icon=prong
+Terminal=false
+Categories=Game;ArcadeGame;
+Keywords=pong;ball;paddle;teams;

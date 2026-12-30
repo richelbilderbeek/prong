@@ -1,29 +1,42 @@
 # Prong
 
-Cooperative Pong game, written in Processing.
+Prong is a cooperative Pong game for two teams of one or two players.
+It is one of [Richèl Bilderbeek's games](https://richelbilderbeek.github.io/games).
 
-![Prong v1.0](prong_1_0.png)
+![Prong, version 1.3](screenshots/prong_1_3.png)
 
-You can [play the game on its website](play.md)
-or at [itch.io](https://richelbilderbeek.itch.io/prong).
+- [Play it in your browser](play.md)
+  or at [itch.io](https://richelbilderbeek.itch.io/prong)
+- [Download the Windows version](https://richelbilderbeek.github.io/prong/prong_windows.zip): unzip it and run `prong.exe`
+- [Download the Debian package](https://richelbilderbeek.github.io/prong/prong.deb), for Debian 13 and Ubuntu 24.04 or newer:
+  see [how to install it](#install-on-debian-and-ubuntu)
 
-## Gameplay
+Prong is written in Processing.
 
-Prong is a cooperative Pong game.
+## How to play
 
-Players 1 and 3 control the upper red paddle.
-Players 2 and 4 control the lower blue paddle.
+The goal is to never let the ball pass the paddle of your team,
+and to get the ball past the paddle of the other team.
 
-Goal is to never let the ball pass your team's paddle,
-and to get the ball to pass the other team's paddle.
+Team|Player|Left|Right
+----|------|----|-----
+Red (top)|1|`A`|`S`
+Red (top)|3|`'`|`\`
+Blue (bottom)|2|`H`|`J`
+Blue (bottom)|4|Left arrow key|Right arrow key
 
-## Controls
+Holding a key changes the speed of the paddle.
+When teammates hold the same direction, their paddle speeds up faster.
 
-- `a`: player 1 left
-- `s`: player 1 right
-- `h`: player 2 left
-- `j`: player 2 right
-- `'`: player 3 left
-- `\`: player 3 right
-- arrow left: player 4 left
-- arrow right: player 4 right
+## Install on Debian and Ubuntu
+
+Download and install the package:
+
+```bash
+wget https://richelbilderbeek.github.io/prong/prong.deb
+sudo apt install ./prong.deb
+```
+
+Then start Prong from the menu, or run `prong`.
+Press Escape to quit.
+To remove it again, run `sudo apt remove prong`.

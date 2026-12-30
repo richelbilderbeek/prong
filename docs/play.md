@@ -2,20 +2,18 @@
 
 Click the game, then use the keys:
 
-- Top (red) player: `A` to go left, `S` to go right
-- Bottom (blue) player: `H` to go left, `J` to go right
+Team|Player|Left|Right
+----|------|----|-----
+Red (top)|1|`A`|`S`
+Red (top)|3|`'`|`\`
+Blue (bottom)|2|`H`|`J`
+Blue (bottom)|4|Left arrow key|Right arrow key
 
-Each player can have a teammate:
-
-- Top (red) player: `'` to go left, `\` to go right
-- Bottom (blue) player: left and right arrow keys
-
-Holding a key changes the speed of a player.
-When teammates press the same direction together,
-the player speeds up faster.
+Holding a key changes the speed of the paddle.
+When teammates hold the same direction, their paddle speeds up faster.
 
 <!-- markdownlint-disable MD033 --><!-- Need HTML here -->
 
-<iframe src="game/prong.html" scrolling="no" style="border: 0; width: 100%; aspect-ratio: 1 / 1"></iframe>
+<iframe src="game/prong.html" title="Prong" scrolling="no" style="border: 0; width: 100%; aspect-ratio: 600 / 600"></iframe>
 
 <!-- markdownlint-enable MD033 -->

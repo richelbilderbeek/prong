@@ -77,3 +77,11 @@ NAISS
 Devlog
 devlog
 itchio
+Bilderbeek's
+GPL
+GoatCounter
+Zensical
+codecov
+js
+richelbilderbeek
+Prong
